@@ -219,7 +219,7 @@ Example response from the API reference, abridged — real values depend on the 
 |---|---|---|
 | `url` | string |  |
 | `name` | string |  |
-| `tags` | object |  |
+| `tags` | null |  |
 | `venue` | object |  |
 | `venue.id` | string |  |
 | `venue.city` | string |  |
@@ -229,7 +229,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `venue.country` | string |  |
 | `venue.latitude` | number |  |
 | `venue.longitude` | number |  |
-| `venue.postal_code` | object |  |
+| `venue.postal_code` | null |  |
 | `domain` | string |  |
 | `format` | string |  |
 | `images` | string[] |  |
