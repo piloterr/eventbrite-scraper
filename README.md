@@ -8,15 +8,15 @@
 
 The **Piloterr Eventbrite Scraper API** lets you extract public data from Eventbrite as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Eventbrite Event API** — Get one Eventbrite event by detail URL or numeric id: venue, organizer, schedule, and description (1 credit).
+- **Eventbrite Event API** — Get one Eventbrite event by detail URL or numeric id: venue, organizer, schedule, and description (100 credits).
 - **Eventbrite Search API** — Search Eventbrite events by keyword or paste a city/category URL.
 
 Use it for price tracking, review and reputation monitoring, local market research or logistics tracking.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Eventbrite Event API](#eventbrite-event-api) | `/v2/eventbrite/event` | 1 | Get one Eventbrite event by detail URL or numeric id |
-| [Eventbrite Search API](#eventbrite-search-api) | `/v2/eventbrite/search` | 1 | Search Eventbrite events by keyword or paste a city/category URL. Returns event cards and pagination (1 credit). |
+| [Eventbrite Event API](#eventbrite-event-api) | `/v2/eventbrite/event` | 100 | Get one Eventbrite event by detail URL or numeric id |
+| [Eventbrite Search API](#eventbrite-search-api) | `/v2/eventbrite/search` | 100 | Search Eventbrite events by keyword or paste a city/category URL. Returns event cards and pagination (100 credits). |
 
 ## Table of contents
 
@@ -47,9 +47,9 @@ pip install requests        # Python
 
 ## Eventbrite Event API
 
-Get one Eventbrite event by detail URL or numeric id: venue, organizer, schedule, and description (1 credit).
+Get one Eventbrite event by detail URL or numeric id: venue, organizer, schedule, and description (100 credits).
 
-`GET | POST https://api.piloterr.com/v2/eventbrite/event` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/eventbrite/event` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -245,9 +245,9 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Eventbrite Search API
 
-Search Eventbrite events by keyword or paste a city/category URL. Returns event cards and pagination (1 credit).
+Search Eventbrite events by keyword or paste a city/category URL. Returns event cards and pagination (100 credits).
 
-`GET | POST https://api.piloterr.com/v2/eventbrite/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/eventbrite/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -465,7 +465,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/eventbrite/event` **1**, `/v2/eventbrite/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/eventbrite/event` **100**, `/v2/eventbrite/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Eventbrite API return?
 
